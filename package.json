@@ -1,0 +1,9 @@
+{
+  "name": "tsgo-parity-bug-reproduction",
+  "version": "0.0.1",
+  "type": "module",
+  "devDependencies": {
+    "@typescript/native-preview": "^7.0.0-dev.20260114.1",
+    "typescript": "5.9.3"
+  }
+}
